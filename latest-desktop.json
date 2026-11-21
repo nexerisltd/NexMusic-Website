@@ -1,12 +1,12 @@
 {
-  "tag": "v0.12.2",
-  "version": "0.12.2",
+  "tag": "v0.12.3",
+  "version": "0.12.3",
   "page": "https://github.com/nexerisltd/NexMusic-Website/releases/tag/latest-desktop",
-  "notes": "# NexMusic Desktop 0.12.2 – lyrics fixed\n\n## Lyrics load again\n- Since v0.11.0 every lyrics fetch crashed with a null-check error before any\n  provider was contacted (the provider-order code removed a map entry and then\n  tried to read it again). The order setting now applies correctly and lyrics\n  (LRCLIB / KuGou / YouTube) load on every track.",
+  "notes": "# NexMusic Desktop 0.12.3 – in-app update install fixed\n\n## \"Restart to update\" works again\n- The auto-download worked, but the final install step failed with\n  \"Windows cannot find ''\" — the launcher passed a compound cmd.exe command\n  whose inner quotes got mangled. The install now runs from a generated batch\n  script (no quoting pitfalls), waits for the app to exit, installs silently\n  and relaunches NexMusic.",
   "assets": {
     "windows": {
       "name": "NexMusic-Setup-x64.exe",
-      "size": 26551424,
+      "size": 26552831,
       "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-Setup-x64.exe"
     }
   }
