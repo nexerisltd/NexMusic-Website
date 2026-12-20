@@ -2,21 +2,21 @@
   "tag": "v0.12.19",
   "version": "0.12.19",
   "page": "https://github.com/nexerisltd/NexMusic-Website/releases/tag/latest-desktop",
-  "notes": "# NexMusic Desktop 0.12.19\n\n## What changed since 0.12.3\n- Update desktop media controls and generated plugins\n\n*(auto-built from the release commit log)*",
+  "notes": "**Full Changelog**: https://github.com/nexerisltd/NexMusic-Desktop/compare/v0.12.4...v0.12.19\n",
   "assets": {
     "windows": {
       "name": "NexMusic-Setup-x64.exe",
-      "size": 30248834,
+      "size": 30252608,
       "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-Setup-x64.exe"
     },
     "linux": {
       "name": "NexMusic-linux-amd64.deb",
-      "size": 12275810,
+      "size": 12276374,
       "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-linux-amd64.deb"
     },
     "macos": {
       "name": "NexMusic-macos.dmg",
-      "size": 27454965,
+      "size": 27452264,
       "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-macos.dmg"
     }
   }
