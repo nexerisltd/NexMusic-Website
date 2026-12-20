@@ -1,13 +1,23 @@
 {
-  "tag": "v0.12.3",
-  "version": "0.12.3",
+  "tag": "v0.12.19",
+  "version": "0.12.19",
   "page": "https://github.com/nexerisltd/NexMusic-Website/releases/tag/latest-desktop",
-  "notes": "# NexMusic Desktop 0.12.3 – in-app update install fixed\n\n## \"Restart to update\" works again\n- The auto-download worked, but the final install step failed with\n  \"Windows cannot find ''\" — the launcher passed a compound cmd.exe command\n  whose inner quotes got mangled. The install now runs from a generated batch\n  script (no quoting pitfalls), waits for the app to exit, installs silently\n  and relaunches NexMusic.",
+  "notes": "# NexMusic Desktop 0.12.19\n\n## What changed since 0.12.3\n- Update desktop media controls and generated plugins\n\n*(auto-built from the release commit log)*",
   "assets": {
     "windows": {
       "name": "NexMusic-Setup-x64.exe",
-      "size": 26552831,
+      "size": 30248834,
       "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-Setup-x64.exe"
+    },
+    "linux": {
+      "name": "NexMusic-linux-amd64.deb",
+      "size": 12275810,
+      "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-linux-amd64.deb"
+    },
+    "macos": {
+      "name": "NexMusic-macos.dmg",
+      "size": 27454965,
+      "url": "https://github.com/nexerisltd/NexMusic-Website/releases/download/latest-desktop/NexMusic-macos.dmg"
     }
   }
 }
